@@ -1,0 +1,13 @@
+Process Monitoring Commands
+
+1. ps
+2. ps -ef
+3. top
+4. jobs
+5. echo $$
+6. sleep 120 &
+7. jobs -l
+8. bg %1
+9. fg %1
+10. kill $jobpid
+11. wait $jobpid

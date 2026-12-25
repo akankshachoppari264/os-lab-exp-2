@@ -1,0 +1,6 @@
+#!/bin/bash
+name="Student"
+course="Operating System"
+
+echo "Name: $name"
+echo "Course: $course"
